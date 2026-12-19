@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "generatedAt": "2026-10-13T00:49:11.162942Z",
-  "checkedAt": "2026-12-19T19:13:34.506074Z",
+  "checkedAt": "2026-12-19T22:07:54.189431Z",
   "pollRevision": "9c56c1331a113f2172a5bee70dcce5d05bd71098ed0ce2f4da6b7c55383c2293",
   "electionDate": "2026-10-25",
   "candidates": [
@@ -143,14 +143,14 @@
     {
       "id": "pollingdata",
       "status": "ok",
-      "checkedAt": "2026-12-19T19:13:34.506074Z",
+      "checkedAt": "2026-12-19T22:07:54.189431Z",
       "acceptedPolls": 0
     },
     {
       "id": "polymarket",
       "status": "unavailable",
-      "checkedAt": "2026-12-19T19:13:34.506074Z",
-      "error": "403 Client Error: Forbidden for url: https://gamma-api.polymarket.com/events/slug/brazil-presidential-election"
+      "checkedAt": "2026-12-19T22:07:54.189431Z",
+      "error": "Evento encerrado ou inativo"
     }
   ],
   "methodology": "Um levantamento recente por instituto, janela de 14 dias, meia-vida de 7 dias, peso amostral com teto. Votos válidos publicados têm prioridade; totais são convertidos somente entre os dois nomes e identificados como calculados. Base desconhecida não entra. Mercados ficam separados. Modelo normal exploratório com desvio estrutural mínimo de 3 pontos de votos válidos, dispersão dos institutos, distância da eleição e idade da coleta; sem calibração histórica."
